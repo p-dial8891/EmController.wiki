@@ -10,7 +10,7 @@ Create a subsystem ( more accurately a process ) that handles disk reads and wri
 Create a subsystem that automatically downloads tracks from a [polaris](https://github.com/agersant/polaris) music server
 
 ## Phase 4
-Define realtime messages that relay information used by the display subsystem. These messages would show when to display a 'busy' icon on the screen.
+Define realtime messages that relay information used by the display subsystem. These messages would show things like when to display a 'busy' icon on the screen.
 
 ## Phase 5
 Modify the controller code to accept USB HID mouse events. This will be combined with the activity of creating a PS2 thumb joystick USB device.
